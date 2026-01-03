@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>LOCALIZZA</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+    <div class="cabecalho">
+        <img src="IMG/Logo.png" alt="Logo" class="logo">
+
+        <nav class="nav-botoes">
+            <div class="nav-container">
+                <button class="btn-nav ativo">Cadastro</button>
+                <button class="btn-nav">Consulta</button>
+                <button class="btn-nav">Localiza</button>
+            </div>
+        </nav>
+    </div>
+
+    <!-- CADASTRO -->
+    <section class="cadastro">
+    <form class="form-cadastro">
+
+        <label>
+            Nome
+            <input type="text" name="nome">
+        </label>
+
+        <div class="linha-dupla">
+            <label>
+                Data de Nasc.
+                <input type="date" name="data_nascimento">
+            </label>
+
+            <label>
+                Tipo Sanguíneo
+                <select name="tipo_sanguineo">
+                    <option value="">Selecione</option>
+                    <option>A+</option>
+                    <option>A-</option>
+                    <option>B+</option>
+                    <option>B-</option>
+                    <option>AB+</option>
+                    <option>AB-</option>
+                    <option>O+</option>
+                    <option>O-</option>
+                </select>
+            </label>
+        </div>
+
+        <label>
+            CPF
+            <input type="text" name="cpf">
+        </label>
+
+    </form>
+</section>
+
+
+    <script src="JS/script.js"></script>
+</body>
+</html>
